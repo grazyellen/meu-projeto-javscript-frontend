@@ -1,0 +1,218 @@
+@font-face {
+    font-family: Product Sans; /*nome da fonte*/
+    src: url(Fonts/Product\ Sans\ Bold.ttf) /*localização da fonte*/
+}
+
+*{
+    margin:0; /*remove a margem padrão dos elementos*/
+    padding:0; /*remove o espaçamento padrão dos elementos*/
+    box-sizing: border-box; /*inclui o padding e a borda na largura e altura do elemento*/
+    font-family: Product Sans;
+}
+
+html,
+body {
+    height: 300; /*altura total da tela*/
+    width: 100%; /*largura total da tela*/
+}
+
+body::-webkit-scrollbar{ /*estiliza a barra de rolagem*/
+    width: 0; /*esconde a barra de rolagem*/
+}
+
+#main {
+    width:100%; /*largura total da tela*/
+    height: 100vh; /*altura total da tela*/
+    background: orangered; /*cor de fundo*/
+}
+
+.nav-container{
+    position: fixed; /*fixa a barra de navegação no topo*/
+    display: flex; /*alinhar os itens na horizontal*/
+    align-items: center; /*alinha os itens no centro*/
+    justify-content: space-between; /*espaço entre os itens*/
+    width: 100%; 
+    height: 10vh; 
+    z-index: 99; /*garante que a barra de navegação fique acima de outros elementos*/
+}
+
+.nav-container a{
+     color: white; /*cor do texto*/
+     text-decoration: none; /*remove o sublinhado dos links*/
+     font-size: 16px; /*tamanho da fonte*/
+}
+
+.nav-menu {
+    display: flex; /*alinhar*/
+    gap: 50px; /*espaço entre os itens*/
+}
+
+.nav-container img { 
+    width: 25px;
+    height: 25px;
+    object-fit: cover; /*corta a imagem para caber no tamanho definido*/
+}   
+
+.hero {
+    display: flex; 
+    align-items: center; /*alinha os itens no centro verticalmente*/
+    justify-content: center; 
+    width: 100%;
+    height: 100vh; 
+    background: linear-gradient(150deg, rgb(255,166,0), rgb(255,94,0)); /*rgb pra criar cores e linear gratident pra fazer o degrade*/
+}
+
+.hero h1 {
+     font-size: 25vw;/*tamanho da fonte em relação a largura da tela, nesse caso 25% da largura*/
+    color: white;
+}
+
+.fanta {
+    position: absolute; /*posiciona a imagem de forma absoluta, no local onde a gente definir*/
+    width: 40%;
+    z-index: 2; 
+}
+
+.laranja-cortada {
+   position: absolute; /*posiciona a imagem de forma absoluta, no local onde a gente definir*/
+    width: 15%;
+    top: 10%; /*distancia do topo*/
+    left: 32%; /*distancia da esquerda*/
+    z-index: 2; 
+}
+
+.laranja {
+        position: absolute;
+        width: 20%;
+        z-index: 3; /*ficar acima da imagem da fanta*/
+        top: 55%;
+        right: 30%;
+}
+
+.folha {
+    top: 10%;
+    left: 0%;
+    width: 18%;
+    transform: rotate(60deg); /*rotaciona a imagem*/
+    position: absolute;
+}
+
+.folha2 {
+     position: absolute;
+    width: 12%;
+    top: 70%;
+    left: 80%;
+    transform: rotate(-90deg);
+}
+
+.folha3 {
+    position: absolute;
+    width: 20%;
+    top: 10%;
+    right: 0%;
+
+}
+
+/*EDITANDO A SEGUNDA SESSÃO*/
+
+.two {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: #4d231c;
+}
+
+.left-side, .right-side{
+    display:flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5vh;
+    width: 50%;
+    height: 100%;
+}
+
+.left-side svg{
+    margin-top:50vh;
+    width: 50%;
+    transform: rotateX(50deg);
+}
+
+.right-side h2 {
+    color: white;
+    font-size: 5vw;
+}
+
+.right-side p {
+    color: white;
+    font-size: 1vw; /* vh é viewhigh, tela inteira do monitor e vw é viewwidth, largura da tela*/
+    width: 80%;
+}
+
+
+/*ESTILIZANDO A TERCEIRA SESSÃO*/
+.three {
+    position: relative;
+    display : flex; /*usar display grid só em casos especificos*/ 
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+    min-height: 200vh;
+    padding-top: 40vh; /* controla a altura em relação às latas */
+    gap: 5vh;
+   background: linear-gradient(150deg, rgb(255,166,0), rgb(255,94,0));
+}
+
+
+.card {
+    position: relative; /*definido em uma div pro absolute funcionar*/
+    display: flex;
+    background: white;
+    align-items: center;
+    width: 25vw;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2vh;
+    height: 70vh;
+    border-radius: 20px;
+    transform: translateY(-45vh);
+}
+
+.card h3 {
+    margin-top: 40vh;
+    font-size: 3vw;
+    color: black;
+}
+
+.card button {
+    font-size: 1vw;
+    border-radius: 50px;
+    border: none;
+    background-color: rgb(255,149,0);
+    color: #fff;
+    padding: 1vw 2vw;
+}
+
+#cocacola {
+    position:absolute;
+    top: -15%;
+    width: 110%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+#pepsi {
+    position:absolute;
+    top: -15%;
+    width: 110%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+.lemon {
+    position: absolute;
+    top: -35%;
+    left: 50%;
+    width: 25vw;
+    transform: translate(-50%, 0%);
+}
+
